@@ -1,431 +1,169 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-  <meta charset="UTF-8">
-  <title>Pranesh Shakya –Official Music, Videos & Tour</title>
-
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Official site of Pranesh Shakya. Music, videos, kids songs, and updates." />
-
-  <link rel="icon" href="assets/img/praneshcreation.png" type="image/png">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
-
-  <style>
-    body {
-      font-family: 'Segoe UI', Arial, sans-serif;
-      background: #131313;
-      color: #eee;
-      margin: 0;
-    }
-
-    /* HEADER */
-    header {
-      background: #403b3b;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding: 1rem 5vw;
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      box-shadow: 0 3px 24px #0009;
-    }
-
-    .logo-image img {
-      height: 58px;
-      transition: transform 0.24s;
-    }
-
-    .logo-image a:hover img {
-      transform: scale(1.07);
-    }
-
-    .menu-section a {
-      color: #ffeea0;
-      margin: 0 1.4rem;
-      text-decoration: none;
-      font-weight: 600;
-      letter-spacing: 0.06em;
-      transition: 0.2s;
-    }
-
-    .menu-section a:hover {
-      color: #60afff;
-    }
-
-    @media (max-width: 800px) {
-      .menu-section {
-        display: none;
-      }
-    }
-
-    /* HERO */
-    #hero-banner {
-      background: linear-gradient(120deg, #222 65%, #3753ac 130%);
-      padding: 4rem 2vw;
-      display: flex;
-      align-items: center;
-      flex-wrap: wrap;
-      justify-content: center;
-    }
-
-    .hero-left img {
-      width: 260px;
-      border-radius: 22px;
-      margin-right: 48px;
-      box-shadow: 0 2px 28px #0007;
-    }
-
-    .hero-right {
-      max-width: 480px;
-      padding: 1.5rem;
-    }
-
-    .hero-title {
-      font-size: 2.8rem;
-      font-weight: 800;
-      color: #ffdd70;
-      margin-bottom: 0.4em;
-    }
-
-    .hero-release {
-      font-size: 1.15em;
-      color: #d6e2ff;
-      margin-bottom: 23px;
-    }
-
-    .button {
-      background: #60afff;
-      color: #181818;
-      padding: 0.82em 2em;
-      border-radius: 7px;
-      font-weight: 700;
-      text-decoration: none;
-      display: inline-block;
-      transition: .2s;
-    }
-
-    .button:hover {
-      background: #ffdd70;
-    }
-
-    .hero-socials {
-      margin-top: 16px;
-      display: flex;
-      gap: 19px;
-    }
-
-    .hero-socials a {
-      font-size: 2rem;
-      color: #ffeea0;
-      transition: 0.19s;
-    }
-
-    .hero-socials a:hover {
-      color: #60afff;
-      transform: scale(1.13);
-    }
-
-    /* SECTION */
-    .section {
-      background: #1b2440ea;
-      border-radius: 20px;
-      padding: 2.2em 3vw;
-      margin: 60px auto 0;
-      max-width: 980px;
-      box-shadow: 0 6px 34px #2228;
-    }
-
-    .anchor {
-      text-align: center;
-      color: #ffeea0;
-      font-size: 2rem;
-      margin-bottom: 10px;
-    }
-
-    .horizontal {
-      width: 60%;
-      height: 2px;
-      background: #60afff48;
-      border: 0;
-      margin: 12px auto 24px;
-    }
-
-    /* ABOUT */
-    .bio-text {
-      font-size: 1.23em;
-      text-align: center;
-      max-width: 660px;
-      margin: 0 auto;
-      color: #e3ecff;
-    }
-
-    /* PLAYLIST */
-    .playlist-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-      gap: 34px;
-    }
-
-    .playlist-card {
-      background: #232b50ee;
-      border-radius: 15px;
-      padding: 1.3em;
-      box-shadow: 0 2px 32px #1118;
-      text-align: center;
-    }
-
-    .youtube-player {
-      width: 100%;
-      aspect-ratio: 16 / 9;
-      border-radius: 10px;
-      overflow: hidden;
-      position: relative;
-      cursor: pointer;
-    }
-
-    .youtube-player img {
-      width: 100%;
-      height: auto;
-    }
-
-    .play {
-      position: absolute;
-      top: 50%;
-      left: 50%;
-      transform: translate(-50%, -50%);
-      font-size: 3rem;
-      color: white;
-      opacity: 0.8;
-    }
-
-    /* CONTACT */
-    .newsletter_wrapper {
-      text-align: center;
-      padding: 1.2em;
-    }
-
-    .newsletter_wrapper input {
-      padding: 0.8em 1em;
-      width: 220px;
-      border-radius: 6px;
-      border: none;
-    }
-
-    .newsletter_wrapper button {
-      background: #60afff;
-      padding: 0.85em 2em;
-      border-radius: 6px;
-      border: none;
-      cursor: pointer;
-      font-weight: 600;
-    }
-
-    /* FOOTER */
-    .footer {
-      text-align: center;
-      padding: 2em 0;
-      margin-top: 2em;
-      background: #161616e6;
-      color: #ccc;
-    }
-
-    .footer-socials a {
-      font-size: 1.6rem;
-      color: #ffeea0;
-      margin: 0 8px;
-    }
-
-    .footer-socials a:hover {
-      color: #60afff;
-    }
-  </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b0b0d">
+  <title>Pranesh Shakya | Music Videos &amp; Yechu Pichu</title>
+  <meta name="description" content="Explore Pranesh Shakya’s music videos, Nepali and Nepal Bhasa songs, lyric videos and Yechu Pichu’s animated Nepali rhymes for children.">
+  <meta property="og:title" content="Pranesh Shakya | Music &amp; Yechu Pichu">
+  <meta property="og:type" content="website">
+  <meta property="og:description" content="Watch original songs, music videos and animated Nepali rhymes for children.">
+  <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+  <link rel="preload" href="assets/stage.webp" as="image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800;900&amp;family=Noto+Sans+Devanagari:wght@400;600;700;900&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="catalog.js" defer></script>
+  <script src="app.js" defer></script>
 </head>
-
 <body>
-
-  <!-- HEADER -->
+  <svg class="sprites" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="yt" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" d="M23.48 6.3a3.1 3.1 0 0 0-2.15-2.18C19.46 3.6 12 3.6 12 3.6s-7.46 0-9.33.52A3.1 3.1 0 0 0 .52 6.3 32.6 32.6 0 0 0 0 12a32.6 32.6 0 0 0 .52 5.7 3.1 3.1 0 0 0 2.15 2.18c1.87.52 9.33.52 9.33.52s7.46 0 9.33-.52a3.1 3.1 0 0 0 2.15-2.18A32.6 32.6 0 0 0 24 12a32.6 32.6 0 0 0-.52-5.7ZM9.6 8.38v7.24L15.9 12Z"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" d="M6 4.7a1.7 1.7 0 0 1 2.6-1.4L21 10.6a1.65 1.65 0 0 1 0 2.8L8.6 20.7A1.7 1.7 0 0 1 6 19.3Z"/></symbol>
+    <symbol id="fb" viewBox="0 0 24 24"><path fill="currentColor" d="M24 12.1a12 12 0 1 0-13.88 11.75v-8.36H7.08V12h3.04V9.34c0-3.02 1.8-4.69 4.55-4.69 1.32 0 2.7.24 2.7.24v2.96h-1.52c-1.49 0-1.96.92-1.96 1.86V12h3.34l-.53 3.49h-2.81v8.36A12 12 0 0 0 24 12.1Z"/></symbol>
+    <symbol id="ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.1"><rect x="2" y="2" width="20" height="20" rx="6"/><circle cx="12" cy="12" r="4.7"/></g><circle fill="currentColor" cx="18.1" cy="5.9" r="1.3"/></symbol>
+    <symbol id="tt" viewBox="0 0 24 24"><path fill="currentColor" d="M17.45 1c.35 3.05 2.27 5.05 5.28 5.3v4.05a10.86 10.86 0 0 1-5.4-1.7l.01 7.53a7.18 7.18 0 1 1-7.15-7.15c.38 0 .75.03 1.14.09v4.13a3.22 3.22 0 1 0 1.96 2.96V1Z"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/></symbol>
+    <symbol id="globe" viewBox="0 0 24 24"><g stroke="currentColor" stroke-width="1.7" fill="none"><circle cx="12" cy="12" r="9.4"/><ellipse cx="12" cy="12" rx="4" ry="9.4"/><path d="M2.6 12h18.8"/></g></symbol>
+    <symbol id="mail" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M4 4.5h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-11a2 2 0 0 1 2-2Zm-1.5 1 9.5 7 9.5-7"/></symbol>
+    <symbol id="wave" viewBox="0 0 40 28"><path stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M2 12v4m5-7v10m5-14v18m5-11v4m5-14v24m5-18v12m5-14v16m5-11v6"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19" stroke="currentColor" stroke-linecap="round" stroke-width="2"/></symbol>
+    <symbol id="disc" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.85"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="2.55"/><path d="M5.8 11a6.4 6.4 0 0 1 5.1-5.1M18.2 13a6.4 6.4 0 0 1-5.1 5.1"/></g></symbol>
+    <symbol id="previous" viewBox="0 0 24 24"><path fill="currentColor" d="M5 4h2.6v16H5zM20 5a1 1 0 0 0-1.52-.84L8.5 11.17a1 1 0 0 0 0 1.66l9.98 7.01A1 1 0 0 0 20 19Z"/></symbol>
+    <symbol id="next-track" viewBox="0 0 24 24"><path fill="currentColor" d="M19 4h-2.6v16H19zM4 5a1 1 0 0 1 1.52-.84l9.98 7.01a1 1 0 0 1 0 1.66l-9.98 7.01A1 1 0 0 1 4 19Z"/></symbol>
+    <symbol id="share" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.85"><circle cx="5" cy="12" r="3"/><circle cx="18.1" cy="5" r="3"/><circle cx="18.1" cy="19" r="3"/><path d="m7.6 10.55 7.85-4.13m-7.85 7.13 7.85 4.13"/></g></symbol>
+    <symbol id="notes" viewBox="0 0 24 24"><path fill="currentColor" d="M9 5l12-3v15c0 3-5 5-7 2-1.8-3 1.2-6 5-5V7L10 9.3V19c0 3-5 5-7 2-2-3 1-6.2 5-5V6Z"/></symbol>
+  </svg>
+  <a class="skip" href="#videos" data-ne="भिडियोमा जानुहोस्">Skip to videos</a>
   <header>
-    <div class="logo-image">
-      <a href="#home">
-        <img src="assets/img/praneshcreation.png" alt="Logo" />
-      </a>
+    <div class="wrap topbar">
+      <a href="#home" class="brand" aria-label="Pranesh Shakya"><img src="assets/monogram.svg" width="85" height="54" alt="PS"></a>
+      <nav id="menu" aria-label="Main">
+        <a href="#home" aria-current="location" data-ne="गृहपृष्ठ">Home</a>
+        <a href="#videos" data-ne="गीतहरू">Music</a>
+        <a href="#yechu" data-ne="येचु पिचु">Yechu Pichu</a>
+        <a href="#about" data-ne="परिचय">About</a>
+        <a href="#contact" data-ne="सम्पर्क">Contact</a>
+      </nav>
+      <div class="tools">
+        <button class="lang" type="button" id="lang" aria-label="नेपालीमा हेर्नुहोस्"><svg aria-hidden="true"><use href="#globe"/></svg><span lang="ne">नेपाली</span></button>
+        <details id="subscribe">
+          <summary><svg aria-hidden="true"><use href="#yt"/></svg><span data-ne="सब्सक्राइब">Subscribe</span><svg aria-hidden="true"><use href="#down"/></svg></summary>
+          <div class="pop">
+            <a href="https://www.youtube.com/@PraneshShakya?sub_confirmation=1" target="_blank" rel="noopener"><img src="assets/main.webp" alt="" width="38" height="38">Pranesh Shakya</a>
+            <a href="https://www.youtube.com/@YechuPichu?sub_confirmation=1" target="_blank" rel="noopener"><img src="assets/kids.webp" alt="" width="38" height="38">Yechu Pichu</a>
+          </div>
+        </details>
+        <button class="hamburger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+      </div>
     </div>
-
-    <nav class="menu-section">
-      <a href="#home">Home</a>
-      <a href="#about">About</a>
-      <a href="#official">Official Songs</a>
-      <a href="#music">Kids Songs</a>
-      <a href="#videos">Lyrical Videos</a>
-      <a href="#subscribe">Contact</a>
-    </nav>
   </header>
-
-  <!-- HERO -->
-  <section id="hero-banner">
-    <div class="hero-left">
-      <img src="assets/img/Pranesh (1).png" alt="Pranesh Portrait">
-    </div>
-
-    <div class="hero-right">
-      <div class="hero-title">Pranesh Shakya</div>
-      <div class="hero-release">New Single Out Now: <strong>Nugaya Duney</strong></div>
-
-      <a href="https://www.youtube.com/watch?v=oZjkX9_gji0" target="_blank" class="button">
-        Watch on YouTube
-      </a>
-
-      <div style="margin-top:10px;">Follow on:</div>
-      <div class="hero-socials">
-        <a href="https://www.instagram.com/pranesh4shakya/" target="_blank"><i class="fab fa-instagram"></i></a>
-        <a href="https://www.youtube.com/@PraneshShakya" target="_blank"><i class="fab fa-youtube"></i></a>
-        <a href="https://www.tiktok.com/@pranesh_shakya" target="_blank"><i class="fab fa-tiktok"></i></a>
-        <a href="https://twitter.com/" target="_blank"><i class="fab fa-x-twitter"></i></a>
-        <a href="https://www.facebook.com/praneshakya/" target="_blank"><i class="fab fa-facebook"></i></a>
+  <main>
+    <section id="home" class="hero" aria-labelledby="artist">
+      <div class="stage" aria-hidden="true"></div>
+      <div class="wrap marquee">
+        <div class="intro">
+          <div class="eyebrow"><svg aria-hidden="true"><use href="#wave"/></svg><span data-ne="गायक">Singer</span><i></i><span data-ne="गीतकार">Songwriter</span><i></i><span data-ne="भिडियो सर्जक">Video Creator</span></div>
+          <h1 id="artist"><span class="first" data-ne="प्रणेश">Pranesh</span> <span class="last" data-ne="शाक्य">Shakya</span></h1>
+          <div class="hero-actions">
+            <a class="btn accent" href="#videos" data-filter="all"><svg aria-hidden="true"><use href="#disc"/></svg><span data-ne="मेरा गीत">Explore music</span></a>
+            <a class="btn outline" href="#yechu"><img src="assets/kids.webp" width="29" height="29" alt=""><span data-ne="येचु पिचु">Yechu Pichu</span></a>
+          </div>
+          <div class="social">
+            <a href="https://www.youtube.com/@PraneshShakya" target="_blank" rel="noopener" aria-label="YouTube"><svg><use href="#yt"/></svg></a>
+            <a href="https://www.instagram.com/pranesh4shakya/" target="_blank" rel="noopener" aria-label="Instagram"><svg><use href="#ig"/></svg></a>
+            <a href="https://www.facebook.com/praneshakya/" target="_blank" rel="noopener" aria-label="Facebook"><svg><use href="#fb"/></svg></a>
+            <a href="https://www.tiktok.com/@pranesh_shakya" target="_blank" rel="noopener" aria-label="TikTok"><svg><use href="#tt"/></svg></a>
+          </div>
+        </div>
       </div>
-    </div>
-  </section>
-
-  <!-- ABOUT -->
-  <section class="section" id="about">
-    <h3 class="anchor">About</h3>
-    <hr class="horizontal" />
-    <p class="bio-text">
-      Pranesh Shakya is a Nepali singer-songwriter known for soulful vocals and creative kids music. His new single "Nugaye Duney"
-      blends contemporary and traditional sounds.
-    </p>
-  </section>
-
-  <!-- OFFICIAL SONGS -->
-  <section class="section" id="official">
-    <h3 class="anchor">Official Songs</h3>
-    <hr class="horizontal" />
-
-    <div class="playlist-grid">
-      <div class="playlist-card">
-        <h4>Nugaya Duney</h4>
-        <div class="youtube-player" data-id="oZjkX9_gji0"></div>
+      <section id="on-repeat" class="wrap feature" aria-label="Artist’s picks" aria-roledescription="carousel">
+        <div class="single" aria-live="polite" aria-atomic="true">
+          <div class="sleeve" aria-hidden="true"><span class="vinyl"></span><img src="assets/oZjkX9_gji0.webp" alt="" width="112" height="80"></div>
+          <div class="track-name"><small class="label" data-ne="मेरो रोजाइ">Artist’s picks</small>
+            <b class="song-name">Nugaya Duney</b>
+          </div>
+        </div>
+        <div class="controls">
+          <button id="prev" type="button" aria-label="Previous pick"><svg aria-hidden="true"><use href="#previous"/></svg></button>
+          <a class="spot" aria-label="Play Nugaya Duney" href="https://www.youtube.com/watch?v=oZjkX9_gji0" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#play"/></svg></a>
+          <button id="next" type="button" aria-label="Next pick"><svg aria-hidden="true"><use href="#next-track"/></svg></button>
+        </div>
+        <div class="sound"><svg id="bars" aria-hidden="true" viewBox="0 0 335 54" preserveAspectRatio="none"></svg><time id="duration">5:28</time></div>
+        <div class="sharing">
+          <button type="button" class="share" aria-label="Share song" title="Share song"><svg aria-hidden="true"><use href="#share"/></svg></button>
+          <span id="notice" role="status"></span>
+        </div>
+      </section>
+    </section>
+    <section class="wrap section" id="videos" aria-labelledby="video-title">
+      <div class="section-head">
+        <h2 id="video-title" data-ne="गीत र भिडियो">Music &amp; videos</h2>
+        <div class="filters" role="group" aria-label="Video categories">
+          <button type="button" data-type="all" aria-pressed="true" data-ne="सबै">All</button>
+          <button type="button" data-type="music" aria-pressed="false" data-ne="म्युजिक भिडियो">Music videos</button>
+          <button type="button" data-type="lyrics" aria-pressed="false" data-ne="लिरिकल भिडियो">Lyric videos</button>
+          <button type="button" data-type="kids" aria-pressed="false" data-ne="येचु पिचु">Yechu Pichu</button>
+        </div>
       </div>
-
-      <div class="playlist-card">
-        <h4>Kanda Pani Phool Huncha |Narendra Pyasi | Prem Maharjan</h4>
-        <div class="youtube-player" data-id="ywms49Tyb2Q"></div>
+      <div id="grid" aria-live="polite"></div>
+      <noscript><a href="https://www.youtube.com/@PraneshShakya/videos">Music videos</a> · <a href="https://www.youtube.com/@YechuPichu/videos">Yechu Pichu</a></noscript>
+      <button class="more btn outline" type="button" aria-expanded="false" aria-controls="grid"><span>Show all videos</span><svg aria-hidden="true"><use href="#down"/></svg></button>
+    </section>
+    <section class="kids-feature" id="yechu" aria-labelledby="kids-heading">
+      <div class="wrap kids-layout">
+        <div class="kids-image"><img src="assets/yechu-pichu.webp" alt="Yechu Pichu characters gathered around a picture in a Nepali courtyard" loading="lazy" width="1152" height="648"></div>
+        <div class="kids-copy">
+          <div class="label"><svg aria-hidden="true"><use href="#notes"/></svg><span data-ne="नेपाली बालगीत">Nepali rhymes for kids</span></div>
+          <h2 id="kids-heading"><span data-ne="येचु">Yechu</span> <em data-ne="पिचु">Pichu</em></h2>
+          <p data-ne="छुकछुके रेल चढौँ, दससम्म गनौँ र चाडपर्वका गीत परिवारसँगै गाऔँ।">Hop on the little train, count to ten or sing a Tihar tune together. These animated rhymes bring Nepali into family playtime.</p>
+          <div class="row">
+            <a class="btn kids-btn" href="#videos" data-filter="kids"><svg aria-hidden="true"><use href="#play"/></svg><span data-ne="बालगीत हेर्नुहोस्">Watch rhymes</span></a>
+            <a class="plain" href="https://www.youtube.com/@YechuPichu" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#yt"/></svg><span data-ne="च्यानल खोल्नुहोस्">Visit channel</span></a>
+          </div>
+        </div>
       </div>
-    </div>
-  </section>
-
-  <!-- KIDS -->
-  <section class="section" id="music">
-    <h3 class="anchor">Kids Songs</h3>
-    <hr class="horizontal" />
-
-    <div class="playlist-grid">
-      <div class="playlist-card">
-        <h4>Dashain Ayo - Vocal</h4>
-        <div class="youtube-player" data-id="z-ZnQaB0oyY"></div>
+    </section>
+    <section class="wrap bio" id="about" aria-labelledby="story-title">
+      <div class="album">
+        <div class="album-print"><img class="ukulele" src="assets/pranesh.png" alt="Pranesh Shakya with his ukulele" width="500" height="500" loading="lazy"><img class="signed" src="assets/signature.svg" alt="" width="155" height="62"></div>
       </div>
-
-      <div class="playlist-card">
-        <h4>Pangra - Pranesh Shakya</h4>
-        <div class="youtube-player" data-id="OyEogNH88Oo"></div>
+      <div class="story">
+        <div class="label"><span data-ne="कलाकार परिचय">Behind the music</span></div>
+        <h2 id="story-title" data-ne="नमस्ते, म प्रणेश।">Namaste, I’m Pranesh.</h2>
+        <p data-ne="म नेपाली र नेपाल भाषामा गीत लेख्छु र गाउँछु। ‘सिमसिम पानी पर्‍यो’ मा मैले शब्द र सङ्गीतदेखि निर्देशन र सम्पादनसम्म गरेँ। ‘नुगया दुने’ र ‘जिगु नुग’ मेरा नेपाल भाषाका गीत हुन्।">I write and sing in Nepali and Nepal Bhasa. For “Sim Sim Pani Paryo”, I wrote the lyrics, composed the music, then directed and edited the video. You can hear my Nepal Bhasa songs in “Nugaya Duney” and “Jigu Nuga”.</p>
+        <p data-ne="येचु पिचुमा म बालबालिकाका लागि नेपाली गीत बनाउँछु। ‘म्याऊँ म्याऊँ बिरालो’ र ‘छुक छुक गर्ने रेल’ मा सानासाना नानीहरू पनि बिरालो र रेलको आवाज निकाल्दै सँगै गाउन सक्छन्।">On Yechu Pichu I make Nepali songs for children. Even before they know all the words, little ones can join in with a cat’s meow or the chug of a train.</p>
+        <a class="btn outline" href="https://www.youtube.com/@PraneshShakya" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#yt"/></svg><span data-ne="मेरो युट्युब च्यानल">My YouTube channel</span></a>
       </div>
-    </div>
-  </section>
-
-  <!-- LYRICAL -->
-  <section class="section" id="videos">
-    <h3 class="anchor">Lyrical Videos</h3>
-    <hr class="horizontal" />
-
-    <div class="playlist-grid">
-      <div class="playlist-card">
-        <h4>Rajai</h4>
-        <div class="youtube-player" data-id="g_V2Mf5pEus"></div>
+    </section>
+    <section id="contact" class="contact">
+      <div class="wrap contact-in">
+        <div>
+          <div class="label" data-ne="सम्पर्क">Get in touch</div>
+          <h2 data-ne="सँगै काम गरौँ।">Let’s make music.</h2>
+          <p data-ne="गीत, म्युजिक भिडियो वा सहकार्यका लागि सम्पर्क गर्नुहोस्।">For music, video projects and collaborations.</p>
+        </div>
+        <a class="btn accent" href="mailto:acdkcha@gmail.com"><svg aria-hidden="true"><use href="#mail"/></svg>acdkcha@gmail.com</a>
       </div>
-
-      <div class="playlist-card">
-        <h4>Sim Sim Pani</h4>
-        <div class="youtube-player" data-id="jAcSQYijeJ8"></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- CONTACT -->
-  <section class="section" id="subscribe">
-    <div class="newsletter_wrapper">
-      <h2>Get Updates & Contact</h2>
-
-      <form id="contactForm">
-        <input type="text" name="email" placeholder="Enter your email" required>
-        <button type="submit">Subscribe</button>
-      </form>
-
-      <div id="form-message" style="margin-top:1em;color:#ffd457;"></div>
-
-      <div style="margin-top:1em;color:#c6d8ff;">
-        Email: <a href="mailto:acdkcha@gmail.com" style="color:#60afff;">acdkcha@gmail.com</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- FOOTER -->
-  <footer class="footer">
-    <div class="footer-socials">
-      <a href="#"><i class="fab fa-instagram"></i></a>
-      <a href="#"><i class="fab fa-youtube"></i></a>
-      <a href="#"><i class="fab fa-x-twitter"></i></a>
-    </div>
-
-    <div>
-      © 2025 Pranesh Shakya — Built with ❤️
-    </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <a href="#home" class="brand" aria-label="Pranesh Shakya"><img src="assets/monogram.svg" width="85" height="54" alt="PS"></a>
+    <div><a class="domain" href="https://www.praneshshakya.com.np/">www.praneshshakya.com.np</a><span>© <span id="year">2026</span> Pranesh Shakya</span></div>
+    <div class="social">
+            <a href="https://www.youtube.com/@PraneshShakya" target="_blank" rel="noopener" aria-label="YouTube"><svg><use href="#yt"/></svg></a>
+            <a href="https://www.instagram.com/pranesh4shakya/" target="_blank" rel="noopener" aria-label="Instagram"><svg><use href="#ig"/></svg></a>
+            <a href="https://www.facebook.com/praneshakya/" target="_blank" rel="noopener" aria-label="Facebook"><svg><use href="#fb"/></svg></a>
+            <a href="https://www.tiktok.com/@pranesh_shakya" target="_blank" rel="noopener" aria-label="TikTok"><svg><use href="#tt"/></svg></a>
+          </div>
   </footer>
-
-  <!-- SCRIPTS -->
-  <script>
-    // YouTube lazy loader
-    document.querySelectorAll(".youtube-player").forEach(div => {
-      const vid = div.dataset.id;
-      const thumb = `https://img.youtube.com/vi/${vid}/hqdefault.jpg`;
-
-      div.innerHTML = `<img src="${thumb}"><div class="play"><i class="fa fa-play"></i></div>`;
-
-      div.addEventListener("click", () => {
-        div.innerHTML = `<iframe src="https://www.youtube.com/embed/${vid}?autoplay=1"
-          frameborder="0" allowfullscreen allow="autoplay; encrypted-media"></iframe>`;
-      });
-    });
-
-    // Newsletter
-    document.getElementById("contactForm").addEventListener("submit", async function (e) {
-      e.preventDefault();
-
-      const email = this.email.value.trim();
-      const message = document.getElementById("form-message");
-
-      if (!email.match(/^[^\s@]+@[^\s@]+\.[^\s@]+$/)) {
-        message.textContent = "Please enter a valid email.";
-        return;
-      }
-
-      message.textContent = "Processing...";
-
-      const res = await fetch("https://formspree.io/f/mqkrjkwv", {
-        method: "POST",
-        headers: { "Accept": "application/json" },
-        body: JSON.stringify({ email })
-      });
-
-      message.textContent = res.ok
-        ? "Thank you for subscribing!"
-        : "Submission failed. Try again.";
-
-      this.reset();
-    });
-  </script>
-
+  <dialog id="send" aria-labelledby="share-title"><div class="dialog-head"><h3 id="share-title" data-ne="गीतको लिंक">Share this song</h3><button type="button" aria-label="Close" autofocus><svg><use href="#close"/></svg></button></div><div class="link-body"><label for="share-link" data-ne="यो लिंक कपी गरेर पठाउनुहोस्।">Select and copy the YouTube link.</label><input id="share-link" readonly></div></dialog>
+  <dialog id="player" aria-labelledby="track">
+    <div class="dialog-head"><h3 id="track"></h3><button type="button" aria-label="Close video" autofocus><svg><use href="#close"/></svg></button></div>
+    <div id="screen"></div>
+    <div class="dialog-foot"><span id="credit"></span><a id="youtube-link" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#yt"/></svg><span data-ne="युट्युबमा हेर्नुहोस्">Watch on YouTube</span></a></div>
+  </dialog>
 </body>
-
 </html>
